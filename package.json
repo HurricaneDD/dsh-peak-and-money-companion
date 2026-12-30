@@ -1,6 +1,6 @@
 {
   "name": "dsh-peak-companion",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "峰谷时段提醒 + DeepSeek API 余额卡片：峰谷胶囊（可配置峰时区间、倒计时、节假日规则）与余额卡片合并为一个插件，桌面端位于会话头部图标左侧，移动端竖屏在输入框下方居中。",
   "type": "module",
   "main": "lib/index.js",
