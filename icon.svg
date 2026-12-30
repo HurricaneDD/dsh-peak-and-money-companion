@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <clipPath id="pkc-capsule">
+      <rect x="5" y="13" width="26" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pkc-capsule)">
+    <rect x="4.5" y="12.5" width="14" height="11" fill="#7f1d1d" stroke="#991b1b" stroke-width="1"/>
+    <rect x="17.5" y="12.5" width="14" height="11" fill="#14532d" stroke="#166534" stroke-width="1"/>
+  </g>
+</svg>

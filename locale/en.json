@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Peak valley companion",
+    "description": "Shows a peak/idle pill with a next-transition countdown plus a DeepSeek API balance card. On desktop both sit to the left of the session header's top-right icons; on mobile portrait they center side by side under the composer. Click the pill to open details and edit peak ranges (persisted in the profile directory). Weekends and 2026–2027 Chinese public holidays are always idle; a toast and system notification remind you 10 minutes before weekday peaks (reminder only, never enforced). The balance is fetched server-side from api.deepseek.com every 5 minutes using the DEEPSEEK_API_KEY credential; the key never reaches the browser. Without a key the card shows '--'. Disabling the plugin removes both cards, the reminder, and its HTTP routes.",
+    "detail": "docs/DETAIL.md"
+  }
+}

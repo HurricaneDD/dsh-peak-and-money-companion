@@ -1,0 +1,6 @@
+# dsh-peak-companion bundle patch：插入合并后的峰谷助手插件行。
+# 安装：`dsh plugin --profile web add <本目录绝对路径>`，
+# 或从 GitHub 安装：`dsh plugin --profile web add github:HurricaneDD/dsh-peak-and-money-companion`。
+- insert:
+    - id: dsh-peak-companion
+      name: 'dsh-peak-companion'

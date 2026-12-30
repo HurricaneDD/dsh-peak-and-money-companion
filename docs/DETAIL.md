@@ -1,0 +1,1 @@
+![Peak pill and balance card to the left of the session header icons](preview.svg)
